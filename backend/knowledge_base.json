@@ -1,0 +1,122 @@
+[
+  {
+    "id": "doc1",
+    "category": "injury",
+    "title": "Lower Back Pain from Deadlifts",
+    "content": "Lower back pain after deadlifting is often caused by rounding the lumbar spine during the pull. Focus on engaging the lats, bracing the core, and maintaining a neutral spine. If pain persists, rest and apply ice. Alternatives include trap bar deadlifts or Romanian deadlifts with lighter loads."
+  },
+  {
+    "id": "doc2",
+    "category": "injury",
+    "title": "Shoulder Impingement in Bench Press",
+    "content": "Shoulder impingement during bench press usually stems from flared elbows relative to the torso. Tuck the elbows to a 45-degree angle. Retract the scapula to stabilize the shoulder joint. Incorporate face pulls and rotator cuff external rotations for rehab. Avoid barbell bench press temporarily and switch to dumbbell floor presses."
+  },
+  {
+    "id": "doc3",
+    "category": "injury",
+    "title": "Patellar Tendinitis (Jumper's Knee)",
+    "content": "Patellar tendinitis presents as pain below the kneecap, often from high impact or excessive quad dominance. Management includes reducing jumping volume, doing isometric holds like Spanish squats, and gradually progressing to heavy slow resistance training. Avoid deep knee flexion under heavy load until pain subsides."
+  },
+  {
+    "id": "doc4",
+    "category": "injury",
+    "title": "Tennis Elbow from Pulling Movements",
+    "content": "Tennis elbow (lateral epicondylitis) can flare up during pull-ups or rows from over-gripping. Use lifting straps to reduce grip demands. Perform eccentric wrist extensions with a light dumbbell for rehab. Switch to neutral grip pulling to reduce strain on the lateral elbow extensors."
+  },
+  {
+    "id": "doc5",
+    "category": "injury",
+    "title": "Hamstring Strain Management",
+    "content": "A pulled hamstring requires acute rest followed by gradual reloading. Start with isometric hamstring bridges and progress to eccentric exercises like Nordic curls and Romanian deadlifts. Avoid high-speed sprinting and maximum stretching until strength is restored."
+  },
+  {
+    "id": "doc6",
+    "category": "injury",
+    "title": "Hip Flexor Pain during Squats",
+    "content": "Pinching deep in the hip during squats is often femoroacetabular impingement or hip flexor strain. Widen the stance, point toes out slightly, and avoid going deeper than a natural range of motion. Strengthen the glutes to balance hip forces."
+  },
+  {
+    "id": "doc7",
+    "category": "injury",
+    "title": "Shin Splints in Runners",
+    "content": "Shin splints are micro-tears in the muscle and bone tissue along the tibia, mostly caused by sudden increases in running volume. Rest, apply ice, and switch to low-impact cardio like cycling or swimming. Strengthening the tibialis anterior can help prevent recurrence."
+  },
+  {
+    "id": "doc8",
+    "category": "workout",
+    "title": "Hypertrophy Basics",
+    "content": "To build muscle (hypertrophy), aim for 3-4 sets of 8-12 repetitions per exercise. Lift reasonably heavy weights (e.g., 70-80% 1RM) and focus on training close to failure (leave 1-2 reps in the tank). Ensure adequate protein intake to support muscle repair."
+  },
+  {
+    "id": "doc9",
+    "category": "workout",
+    "title": "Building Maximal Strength",
+    "content": "For maximal strength, use heavy loads (85-100% 1RM) for low repetitions (1-5 reps). Rest periods of 3-5 minutes between sets are critical to allow central nervous system recovery. Focus on compound movements like squats, deadlifts, and presses."
+  },
+  {
+    "id": "doc10",
+    "category": "workout",
+    "title": "Cardio for Fat Loss",
+    "content": "Zone 2 steady-state cardio (e.g., brisk walking, light cycling) done for 30-45 minutes improves mitochondrial density and uses fat as a primary fuel source. HIIT (High-Intensity Interval Training) is more time-efficient but harder to recover from if mixed with heavy lifting."
+  },
+  {
+    "id": "doc11",
+    "category": "workout",
+    "title": "Progressive Overload Principle",
+    "content": "Progressive overload is the foundation of progress. It means gradually increasing the stress placed upon the body. You can achieve this by adding weight, increasing reps, increasing sets, or decreasing rest time over successive weeks."
+  },
+  {
+    "id": "doc12",
+    "category": "workout",
+    "title": "Mobility Routine for the Squat",
+    "content": "Adequate ankle dorsiflexion and hip mobility are essential for a deep, safe squat. Recommended drills include the Goblet Squat Prying stretch, ankle wall stretches, and couch stretch for the hip flexors."
+  },
+  {
+    "id": "doc13",
+    "category": "workout",
+    "title": "Core Stabilization vs. Flexion",
+    "content": "Traditional core exercises like crunches focus on spinal flexion. However, functional core strength is about stabilization (anti-extension, anti-rotation). Planks, ab wheel rollouts, and Pallof presses are safer for the spine and better at building a stable core."
+  },
+  {
+    "id": "doc14",
+    "category": "recovery",
+    "title": "Protein Intake for Muscle Repair",
+    "content": "Consuming adequate protein is essential for recovery. Aim for 1.6 to 2.2 grams of protein per kilogram of body weight per day. Distribute this across 3-5 meals to optimize muscle protein synthesis. Whey protein post-workout is effective but not mandatory if total daily intake is met."
+  },
+  {
+    "id": "doc15",
+    "category": "recovery",
+    "title": "Sleep and Hormonal Balance",
+    "content": "Sleep is the ultimate performance enhancer. During deep sleep, the body secretes Human Growth Hormone (HGH) which aids tissue repair. Aim for 7-9 hours of quality sleep. Poor sleep significantly impairs insulin sensitivity, increases cortisol, and reduces muscle recovery."
+  },
+  {
+    "id": "doc16",
+    "category": "recovery",
+    "title": "Active Recovery Modalities",
+    "content": "Active recovery involves low-intensity exercise to promote blood flow and nutrient delivery without adding significant stress. Examples include walking, light cycling, or swimming. Active recovery is generally superior to complete rest for relieving delayed onset muscle soreness (DOMS)."
+  },
+  {
+    "id": "doc17",
+    "category": "recovery",
+    "title": "Cold Exposure and Ice Baths",
+    "content": "Cold water immersion can reduce inflammation and perceived soreness after intense workouts. However, using ice baths immediately after hypertrophy training (muscle building) can blunt the inflammatory signal necessary for muscle growth. Save cold exposure for rest days or extreme performance recovery."
+  },
+  {
+    "id": "doc18",
+    "category": "recovery",
+    "title": "Hydration and Electrolytes",
+    "content": "Muscle cramps and fatigue often stem from dehydration and electrolyte imbalances. Drink water consistently. If sweating heavily, ensure adequate intake of sodium, potassium, and magnesium to maintain muscle contractility and nerve function."
+  },
+  {
+    "id": "doc19",
+    "category": "recovery",
+    "title": "Massage and Foam Rolling",
+    "content": "Myofascial release tools like foam rollers help desensitize tight muscles and temporarily improve range of motion. While they do not physically break up scar tissue or significantly lengthen muscle, the neurological relaxation effect can aid subjective recovery."
+  },
+  {
+    "id": "doc20",
+    "category": "workout",
+    "title": "Warm-up Protocol",
+    "content": "A proper warm-up consists of 5-10 minutes of light dynamic movement (e.g., jump rope, rowing) to increase core temperature, followed by specific mobility drills, and concluding with lighter warm-up sets of the first working exercise. Avoid static stretching before heavy lifts."
+  }
+]
